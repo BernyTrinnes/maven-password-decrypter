@@ -1,0 +1,142 @@
+### Linux
+# Folders
+.directory/
+.Trash-*/
+
+# Files
+*~
+.fuse_hidden*
+.nfs*
+
+### macOS
+# Folders
+.AppleDB/
+.AppleDesktop/
+Network Trash Folder/
+Temporary Items/
+.apdisk/
+
+# Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+Icon
+
+
+### Windows
+# Folders
+$RECYCLE.BIN/
+
+# Files
+*.stackdump
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+
+### Java
+# Folders
+.mtj.tmp/
+
+# Files
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+### Maven
+# Folders
+target/
+
+# Files
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### JetBrains
+# Folders
+.idea/
+.idea_modules/
+cmake-build-*/
+out/
+
+# Files
+*.iml
+*.ipr
+*.iws
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+modules.xml
+
+### Eclipse
+# Folders
+.sts4-cache/
+.settings/
+.externalToolBuilders/
+.recommenders/
+.apt_generated/
+.apt_generated_test/
+bin/
+tmp/
+
+# Files
+.metadata
+.loadpath
+.recommenders
+.cproject
+.autotools
+.factorypath
+.buildpath
+.target
+.tern-project
+.texlipse
+.springBeans
+.cache-main
+.scala_dependencies
+.worksheet
+.project
+.classpath
+*.swp
+*~.nib
+*.launch
+*.pydevproject
+local.properties
+
+### Backup files
+*.bak
+*.gho
+*.ori
+*.orig
+*.tmp
