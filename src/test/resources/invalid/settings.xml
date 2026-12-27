@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings-security>
+   <servers>
+      <server>
+         <id>server-1</id>
+         <username>username1</username>
+         <password>password1</password>
+      </server>
+   </servers>
+</settings-security>

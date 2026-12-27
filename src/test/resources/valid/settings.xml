@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd">
+   <servers>
+      <server>
+         <id>server-1</id>
+         <username>username1</username>
+         <password />
+      </server>
+      <server>
+         <id>server-2</id>
+         <username>username2</username>
+         <password>password2</password>
+      </server>
+      <server>
+         <id>server-3</id>
+         <username>username3</username>
+         <password>{password3}</password>
+      </server>
+      <server>
+         <id>server-4</id>
+         <username>username4</username>
+         <password>{qD/aRNNYojIH6F+DoB7FKY6YFlYsyQc7635rAhJErI8=}</password>
+      </server>
+      <server>
+         <id>server-5</id>
+         <username>username5</username>
+         <password>{V2F2hg2GO0oHZnby2+t801KdGUpGqq7L65YwQpeIe44=}</password>
+      </server>
+   </servers>
+</settings>

@@ -1,0 +1,13 @@
+<pom>
+   <groupId>org.example</groupId>
+   <artifactId>example-artifact</artifactId>
+   <version>1.0.0-SNAPSHOT</version>
+   
+   <properties>
+      <property1 />
+      <property2>password2</property2>
+      <property3>{password3}</property3>
+      <property4>{qD/aRNNYojIH6F+DoB7FKY6YFlYsyQc7635rAhJErI8=}</property4>
+      <property5>{V2F2hg2GO0oHZnby2+t801KdGUpGqq7L65YwQpeIe44=}</property5>
+   </properties>
+</pom>
