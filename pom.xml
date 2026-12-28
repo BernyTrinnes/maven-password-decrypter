@@ -24,6 +24,14 @@
       <developerConnection>${project.scm.connection}</developerConnection>
       <url>scm:git:https://github.com/BernyTrinnes/maven-password-decrypter</url>
    </scm>
+
+   <distributionManagement>
+      <repository>
+         <id>github</id>
+         <name>GitHub Packages</name>
+         <url>https://maven.pkg.github.com/BernyTrinnes/maven-password-decrypter</url>
+      </repository>
+   </distributionManagement>
    
    <properties>
       <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -136,26 +144,6 @@
          </plugin>
          
          <plugin>
-            <groupId>org.jacoco</groupId>
-            <artifactId>jacoco-maven-plugin</artifactId>
-            <version>${version.plugin.jacoco}</version>
-            <executions>
-               <execution>
-                  <id>agent-for-ut</id>
-                  <goals>
-                     <goal>prepare-agent</goal>
-                  </goals>
-               </execution>
-            </executions>
-         </plugin>
-         
-         <plugin>
-            <groupId>org.sonarsource.scanner.maven</groupId>
-            <artifactId>sonar-maven-plugin</artifactId>
-            <version>${version.plugin.sonar}</version>
-         </plugin>
-         
-         <plugin>
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-assembly-plugin</artifactId>
             <version>${version.plugin.assembly}</version>
@@ -217,4 +205,43 @@
          </plugin>
       </plugins>
    </build>
+
+   <profiles>
+      <profile>
+         <id>sonar</id>
+         <properties>
+            <sonar.coverage.jacoco.xmlReportPaths>${project.reporting.outputDirectory}/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
+         </properties>
+         <build>
+            <plugins>
+               <plugin>
+                  <groupId>org.jacoco</groupId>
+                  <artifactId>jacoco-maven-plugin</artifactId>
+                  <version>${version.plugin.jacoco}</version>
+                  <executions>
+                     <execution>
+                        <id>agent-for-ut</id>
+                        <goals>
+                           <goal>prepare-agent</goal>
+                        </goals>
+                     </execution>
+                     <execution>
+                        <id>report</id>
+                        <phase>verify</phase>
+                        <goals>
+                           <goal>report</goal>
+                        </goals>
+                     </execution>
+                  </executions>
+               </plugin>
+
+               <plugin>
+                  <groupId>org.sonarsource.scanner.maven</groupId>
+                  <artifactId>sonar-maven-plugin</artifactId>
+                  <version>${version.plugin.sonar}</version>
+               </plugin>
+            </plugins>
+         </build>
+      </profile>
+   </profiles>
 </project>
